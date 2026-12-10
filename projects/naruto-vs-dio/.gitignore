@@ -1,0 +1,9 @@
+prev/
+chunk_*.mp4
+chunks.txt
+video_noaudio.mp4
+soundtrack.wav
+_mix_tmp.wav
+final*.mp4
+*.log
+vo/*.raw.wav
