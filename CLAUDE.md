@@ -16,13 +16,15 @@ This repo holds short videos Claude makes for the user, rendered in code and del
   - render at 1440p or higher;
   - export at a high bitrate.
   - Files over 100 MB can't be pushed to GitHub, so send those with the file tool instead.
-- Use original drawings and original music only: no copied anime art or soundtracks.
+- **Original characters only.** Don't draw existing anime, manga or comic characters (Naruto, DIO, Deku, Levi and so on), not even renamed lookalikes. Design new characters with their own looks, names and moves.
+- Music must be original too: no copied soundtracks.
 
 ## Projects
 | Name | Status |
 |---|---|
 | **Would Laura Survive in AOT** | Done: 40 s video in the repo root |
-| **Naruto vs DIO** | v1 done (game style, 1:53). **Next: anime-movie remake.** The user said "keep it for next time", so ask before starting. See `memory/projects/naruto-vs-dio.md`. |
+| **Naruto vs DIO** | v1 done (game style, 1:53). It used existing characters, which it shouldn't have, so a remake needs original characters. See `memory/projects/naruto-vs-dio.md`. |
+| **2v3 anime fight** | Planning. The user asked for Deku + Bakugo vs Levi + Mikasa + Naoya. I offered original characters with those kinds of powers instead (strength and lightning, explosions, blades with grappling lines, super speed). Waiting on their answer. |
 
 ## Tools
 | Tool | Note |

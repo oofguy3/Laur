@@ -3,6 +3,7 @@
 **Also called:** the fight video, Naruto vs Dio
 **Status:** v1 delivered Dec 2026 (`Naruto vs DIO.mp4`, 1:53, 1080p30). The user deferred the remake: "keep it for next time".
 **Source:** `projects/naruto-vs-dio/`
+**Note:** Naruto and DIO are other creators' characters, so drawing them was a mistake. A remake has to use original characters. The camera, sound and quality plans below still apply.
 
 ## v1 (what exists)
 Sage Naruto fights The World DIO on a night rooftop, and Naruto wins on powers. The fight runs:
@@ -28,7 +29,7 @@ It has 37 voice cues, shouted move names, subtitles, move-name callouts and a fi
 - **Keep:** subtitles and move names on screen.
 - **Remove:** health bars, timer, ROUND/FIGHT/K.O., intro and stats cards, winner screen.
 - **Length:** 3+ minutes.
-- **Not decided:** same fight beats or new choreography. The user said to keep it for next time, so ask first.
+- **Not decided:** same fight beats or new choreography, now with original characters. Ask first.
 - **Quality:**
   - characters with real anatomy and shading instead of stick-puppet limbs;
   - render at 1440p or higher;
